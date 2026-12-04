@@ -1,0 +1,106 @@
+NSE Data download Application:
+=========================
+
+Now i want you to make this converted into UI application that will run it Java platform and make complete UI application and user can select the range as well. look and feel should be very excellent, attractive and modern as well. The download folder should be configured and download there. Also the fine name format like dd-mm-yyyy format also have different alternative way as well. The URL and formula or logic should not be visible to the user. All the live information and status as in progress, downloaded status along with file name should be displayed in the second half download textbox area. and all the existing info log file should be displayed at end of the download textbox area.
+
+The fields and UI looks likes below as sample:
+https://girishg4t.github.io/2021/03/15/bhavcopy-downloader.html
+Here only NSE and Date Range fields, download button and reset button to clear alone. Any clarifications there just ask me before going to work. Make it 100% correct, accurate and covers. also 100% production ready and safe. Its would works fine without any issue. Validate it with 100%.
+
+The looks and feels are not good. Also The bottom should be text area should be scroll down using sidebar and see the download with progress bar only.
+
+here some corrections are here:
+1) The file format should have text fields and user can enter any file format only like dd-mm-yyyy or ddmmyyyy etc. Currently field is not visible when application is restore size. So it should be visible as textbox instead of dropdown to enter any format by user and having only text "File Name Format". This field should be mandatory alone and as default as dd-mm-yyyy.
+2) While downloading all the files should be renamed it as per the above added File Name format (Example, dd-mm-yyyy should be renamed based on the file date with the above file name format alone). Also always append file extension should be .csv only (Either custom or any default value along with csv file extension for all files). Update the same into below text area in the box along with status.
+3) Make it look and feel color should be better than now. The color is not good. Make it accordingly.
+4) Some junk chars like Browse and download or in some logs having junk chars (might be symbols etc) that is not supporting now.
+5) Reset button is not available and once reset button is available then all the logs and user fields should be reset or cleared.
+6) This application should be run it in any windows system and support accordingly.
+7) Give me complete source code as well along with jar file as provided already.
+
+Its should be any java version and compatibility to any java version as well.
+
+Also we need to work faster (not parallel and only sequentially). Fields and buttons are not attractive and not good. File Name Format and Download folder should be in the same line because its very lengthy now. Don't give like date mismatch; requested date and file contains etc in the log. if the file is not available other than weekend then file not available and move on next only. Don't say if the file is not available as failed like that. If any site or any other issue then mention that failed like that. Make it very modern and attractive to the user in UI look and feel. Status bar also make it green once completed. 
+Update it accordingly.
+
+
+Looks good, but 
+don't expose the failure counts and status after completion.
+Also make it buttons after the configuration only and add Cancel button and user can click it while executing it.
+Date also able to select from contender and able to enter the same format also by user.
+
+This applicable works with data from 01-Oct-2019 when NSE migrated into new site. (Add note this on the welcome message box)
+User can restore and maximize the application as well and fix accordingly. also NSE button should be fixed in size and visible to the user (little cropped).
+Other than the above don't change anything.
+
+==========
+Convert the existing Macro application into a complete, modern Java-based desktop UI application with an attractive, professional look and feel. Users should be able to select the required date range and download the corresponding files.
+
+The application must include a configurable download folder and support customizable file naming formats, such as `dd-mm-yyyy`, `ddmmyyyy`, and other user-defined formats. The underlying URLs, formulas, and business logic must not be exposed to users.
+
+Display all live information, download progress, completion status, and downloaded file names in the download log text area in the lower half of the application. The text area should support vertical scrolling using a scrollbar. Display all existing information and log messages at the end of the download log area.
+
+Reference UI: 
+https://girishg4t.github.io/2021/03/15/bhavcopy-downloader.html
+
+Use the above application only as a UI reference. The required fields and controls should be limited to:
+- NSE
+- Date Range
+- File Name Format
+- Download button
+- Reset button
+
+Before starting development, ask me if any clarification is required.
+
+# Additional UI and Functional Requirements
+
+The current look and feel are not satisfactory. Redesign the application with a much more attractive, modern, professional, and visually appealing colour scheme and layout.
+
+1. File Name Format Field
+   - Replace the existing dropdown with an editable text field.
+   - The field must remain visible even when the application is restored or resized.
+   - Display only the label "File Name Format".
+   - Make this field mandatory.
+   - Set `dd-mm-yyyy` as the default value.
+   - Allow users to enter any valid date format, such as `dd-mm-yyyy`, `ddmmyyyy`, or other supported formats.
+
+2. File Renaming and Extension
+   - Rename every downloaded file according to the user-provided File Name Format.
+   - Use the actual date associated with each downloaded file when generating its filename.
+   - Always append the `.csv` extension to every downloaded file, irrespective of the custom or default naming format.
+   - Display each renamed filename in the lower download log area along with its corresponding download status.
+
+3. UI Design and Colour Scheme
+   - Improve the overall design with a modern, attractive, professional colour scheme.
+   - Ensure proper alignment, spacing, visibility, and responsiveness.
+   - Maintain a consistent visual appearance across different window sizes.
+
+4. Character and Log Compatibility
+   - Fix all unsupported or junk characters appearing in the UI, including issues in Browse, Download, and log messages.
+   - Ensure all buttons, labels, symbols, and log messages display correctly across supported Windows systems.
+
+5. Reset Functionality
+   - Provide a clearly visible Reset button.
+   - On clicking Reset, clear all log messages and user-entered fields and restore the default field values.
+   - Ensure the application returns to its initial state without leaving previous download information behind.
+
+6. Windows Compatibility
+   - Ensure the application runs reliably on different Windows systems.
+   - Avoid unnecessary external dependencies and ensure compatibility with the supported Java runtime.
+   - Handle errors, network failures, invalid inputs, and interrupted downloads gracefully.
+
+7. Complete Deliverables
+   - Provide the complete Java source code and all supporting project files.
+   - Provide the executable JAR file, similar to the one supplied previously.
+   - Ensure the application can be built, executed, and maintained independently.
+
+### Quality and Validation Requirements
+
+- Deliver a complete, production-ready application.
+- Validate all UI fields, buttons, date formats, file naming conventions, download functionality, and reset behaviour.
+- Verify that all downloaded files have the correct date-based filenames and `.csv` extensions.
+- Test the application at different window sizes, including maximized and restored states.
+- Ensure the download progress, completion status, filenames, and logs are displayed correctly.
+- Validate error handling, Windows compatibility, and application stability.
+
+The final deliverable must include the fully functional application, executable JAR, and complete source code.
