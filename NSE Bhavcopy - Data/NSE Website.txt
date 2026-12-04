@@ -1,0 +1,20 @@
+https://www.nseindia.com/products/content/equities/equities/archieve_eq.htm
+
+1) Select as Bhavcopy and Date
+2) Download and unzip the file
+3) Change to dd-mm-yyyy format
+4) Place the file into Bhavcopy folder
+
+Already Data available:
+========================
+https://github.com/girishg4t/nse-bse-bhavcopy/blob/master/README.md
+
+
+Old Link: http://www1.nseindia.com/content/historical/EQUITIES/2025/DEC/cm01DEC2025bhav.csv
+New link: https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_07122018.csv
+
+
+Repo: https://github.com/mohangbox/Stocks.git
+
+
+
